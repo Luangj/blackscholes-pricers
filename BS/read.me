@@ -1,0 +1,35 @@
+
+the black scholes option pricer utilises brownian motion and the five greeks, to be able 
+to implmenet this into python code we have to deconstruct to its core, that means that understanding 
+d1 and d2, these are intermediary derivative values.
+
+explaining the black scholes formula as simple as possible, stock prices move randomly 
+and we model that using brownian motion in our equation which is a stochastic process.
+black scholes asks what are the chances that the stock exceeds the strike price.
+
+d2 helps answer whether the option will finish ITM, so N(d2) is a probability
+
+d1 is how sensitive is the option. therefore its adjusted for volatility and time, how 
+much does the option price react to changes in the stock price and what is the delta
+delta = N(d1)
+
+
+we can derive d1 and d2 from the BS formulawe 
+we can then use the same formula to equate call and put prices
+and then we can also calculate the greejs
+
+
+the point of the BS formula is that it takes a sigma value and then gives us the marekt price
+this means that BS(sigma) = market price 
+we do this because it is waht we can use to compare across strikes, maturities and underlyings for examople
+in statistical mdoellng we use standardise residuas, normalise them, because raw residuals dont have equal variance (leverage)
+
+the strike K is fixed by the contract
+we are solving for sigma
+ BS isnt the perfect model howeverm it ignores stochastic vol, skew etc
+
+what traders actually use this for is comparing IV to our own predicted IVs
+
+the best use case we can get from this is to translate prices into volatility (sigma)
+
+
