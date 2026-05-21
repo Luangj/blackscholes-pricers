@@ -1,5 +1,6 @@
 from scipy.optimize import brentq
 from core import call_price, put_price, vega
+import numpy as np
 """ S = spot price, K = strike price, T = time to maturity, r = risk free interest rate  """
 """ BS(sigma) = Market price ; we want to find where f(sigma) = 0"""
 
